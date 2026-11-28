@@ -1,4 +1,4 @@
-trueyers = game:GetService("Players")
+local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 local RunService = game:GetService("RunService")
 local TweenService = game:GetService("TweenService")
@@ -6,17 +6,6 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local StarterPack = game:GetService("StarterPack")
 
 local LocalPlayer = Players.LocalPlayer
-
-local ALLOWED_USERS = {
-	["avldmgnz77"] = true,
-	["Abdo_1234r3"] = true,
-	["jsjsjdbdbdjdbd"] = true
-}
-
-if not ALLOWED_USERS[LocalPlayer.Name] then
-	LocalPlayer:Kick("غير مسموح لك باستخدام هذا السكربت.")
-	return
-end
 
 task.wait(1.2)
 
